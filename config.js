@@ -15,13 +15,13 @@ const JULEBORD = {
 //    Disse verdiene er ikke hemmelige – de identifiserer bare prosjektet.
 //    Det er sikkerhetsreglene i database.rules.json som beskytter dataene.
 const FIREBASE_CONFIG = {
-  apiKey: "LIM-INN-HER",
-  authDomain: "LIM-INN-HER",
-  databaseURL: "LIM-INN-HER",
-  projectId: "LIM-INN-HER",
-  storageBucket: "LIM-INN-HER",
-  messagingSenderId: "LIM-INN-HER",
-  appId: "LIM-INN-HER"
+  apiKey: "AIzaSyAk-OWvGDErU14A3qM_4qz_MDOQyVD-Puk",
+  authDomain: "julebord-2026.firebaseapp.com",
+  databaseURL: "https://julebord-2026-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "julebord-2026",
+  storageBucket: "julebord-2026.firebasestorage.app",
+  messagingSenderId: "29129849264",
+  appId: "1:29129849264:web:cf434a216661a1b2ed3e75"
 };
 
 // 3) Kategorier og forslag.
