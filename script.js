@@ -205,7 +205,7 @@ function sjekkDuplikat() {
 }
 
 function oppdaterKnapp() {
-  $("send").disabled = !tilkoblet || !$("varsel").hidden;
+  $("send").disabled = !$("varsel").hidden;
 }
 
 function velgForslag(rett) {
@@ -219,7 +219,11 @@ const ryddTekst = (t) => t.trim().replace(/\s+/g, " ");
 
 async function sendInn(e) {
   e.preventDefault();
-  if (!tilkoblet || !minUid) return visMelding("Ikke koblet til ennå – vent litt og prøv igjen.", true);
+  if (!tilkoblet || !minUid) {
+    return visMelding(tilkoblingFeilet
+      ? "Får ikke kontakt med påmeldingen. Last inn siden på nytt og prøv igjen."
+      : "Kobler til fortsatt. Vent noen sekunder og prøv igjen.", true);
+  }
 
   const navn = ryddTekst($("navn").value);
   const rett = ryddTekst($("rett").value);
