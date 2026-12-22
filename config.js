@@ -40,15 +40,15 @@ const KATEGORIER = [
       "Spekeskinke med melon",
       "Medisterkaker",
       "Julepølse",
+      "Juleskinke og grov sennep",
     ]
   },
   {
     id: "fisk", navn: "Fisk",
     forslag: [
-      "Gambas al ajillo",
-      "Røkelaks på blini",
-      "Skagenrøre på toast",
-      "Laksespyd med sitron",
+      "Rakfiskruller",
+      "Skagenrøre",
+      "Scampi pil pil",
     ]
   },
   {
@@ -57,6 +57,7 @@ const KATEGORIER = [
       "Focaccia med aioli",
       "Bruschetta",
       "Grissini",
+      "Surdeigsbrød",
     ]
   },
   {
@@ -64,8 +65,7 @@ const KATEGORIER = [
     forslag: [
       "Ostefat",
       "Manchego med honning",
-      "Mozzarellaspyd med tomat og basilikum",
-      "Bakt brie",
+      "Caprese",
     ]
   },
   {
@@ -76,6 +76,7 @@ const KATEGORIER = [
       "Minibrownies",
       "Sjokoladedyppede jordbær",
       "Cookies",
+      "Riskrem med karamellkrem og ristede nøtter",
     ]
   },
   {
@@ -86,7 +87,6 @@ const KATEGORIER = [
       "Guacamole med nachos",
       "Vårruller med sweet chili",
       "Gresk salat",
-      "Couscoussalat",
       "Grillet asparges",
       "Pestopasta",
     ]
